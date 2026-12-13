@@ -1,0 +1,155 @@
+{
+  "tracking_uri": "sqlite:///mlflow.db",
+  "experiment_name": "BrainTumorAI",
+  "overall_metrics_csv": "Models_Overall_Comparison.csv",
+  "per_class_metrics_csv": "Models_Comparison.csv",
+  "comparison_run": "Models_Comparison",
+  "comparison_files": [
+    "Models_Comparison.csv",
+    "Models_Overall_Comparison.csv"
+  ],
+  "runs": {
+    "BrainTumorCNN1": {
+      "aliases": ["BrainTumorCNN1", "CNN1"],
+      "metric_prefixes": ["BrainTumorCNN1", "CNN1"],
+      "model_files": ["BrainTumorCNN1_best.pth"],
+      "curve_patterns": ["BrainTumorCNN1_training_history.png"],
+      "params": {
+        "experiment": "EX1",
+        "architecture": "Custom CNN",
+        "image_size": "224x224",
+        "batch_size": 32,
+        "epochs": 30,
+        "optimizer": "SGD",
+        "learning_rate": 0.001,
+        "batch_norm": false,
+        "dropout": 0.5,
+        "pooling": "MaxPool"
+      }
+    },
+    "BrainTumorCNN2": {
+      "aliases": ["BrainTumorCNN2", "CNN2"],
+      "metric_prefixes": ["BrainTumorCNN2", "CNN2"],
+      "model_files": ["BrainTumorCNN2_best.pth"],
+      "curve_patterns": ["BrainTumorCNN2_training_history.png"],
+      "params": {
+        "experiment": "EX2",
+        "architecture": "Custom CNN",
+        "image_size": "224x224",
+        "batch_size": 32,
+        "epochs": 30,
+        "optimizer": "SGD",
+        "learning_rate": 0.001,
+        "batch_norm": false,
+        "dropout": 0.5,
+        "pooling": "MaxPool"
+      }
+    },
+    "BrainTumorCNN3": {
+      "aliases": ["BrainTumorCNN3", "CNN3"],
+      "metric_prefixes": ["BrainTumorCNN3", "CNN3"],
+      "model_files": ["BrainTumorCNN3_best.pth"],
+      "curve_patterns": ["BrainTumorCNN3_training_history.png"],
+      "params": {
+        "experiment": "EX3",
+        "architecture": "Custom CNN",
+        "image_size": "224x224",
+        "batch_size": 32,
+        "epochs": 30,
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_norm": false,
+        "dropout": 0.5,
+        "pooling": "MaxPool"
+      }
+    },
+    "BrainTumorCNN4": {
+      "aliases": ["BrainTumorCNN4", "CNN4"],
+      "metric_prefixes": ["BrainTumorCNN4", "CNN4"],
+      "model_files": [
+        "BrainTumorCNN4_best.pth",
+        "BrainTumorCNN4.onnx",
+        "BrainTumorCNN4.onnx.data"
+      ],
+      "curve_patterns": ["BrainTumorCNN4_training_history.png"],
+      "params": {
+        "experiment": "EX4",
+        "architecture": "Custom CNN",
+        "image_size": "224x224",
+        "batch_size": 32,
+        "epochs": 30,
+        "optimizer": "Adam",
+        "learning_rate": 0.0007,
+        "batch_norm": false,
+        "dropout": 0.5,
+        "pooling": "MaxPool"
+      }
+    },
+    "BrainTumorCNN5": {
+      "aliases": ["BrainTumorCNN5", "CNN5"],
+      "metric_prefixes": ["BrainTumorCNN5", "CNN5"],
+      "model_files": ["BrainTumorCNN5_best.pth"],
+      "curve_patterns": ["BrainTumorCNN5_training_history.png"],
+      "params": {
+        "experiment": "EX5",
+        "architecture": "Modified Custom CNN",
+        "image_size": "224x224",
+        "batch_size": 32,
+        "epochs": 30,
+        "optimizer": "Adam",
+        "learning_rate": 0.0007,
+        "batch_norm": true,
+        "pooling": "MaxPool + AvgPool"
+      }
+    },
+    "BrainTumorEffNet_Stage1": {
+      "aliases": ["BrainTumorEffNet_Stage1", "EffNet_Stage1", "EX6"],
+      "metric_prefixes": ["BrainTumorEffNet_Stage1", "EffNet_Stage1", "EX6"],
+      "model_files": ["BrainTumorEffNet_Stage1_best.pth"],
+      "curve_patterns": [],
+      "params": {
+        "experiment": "EX6",
+        "architecture": "EfficientNetB0",
+        "training_strategy": "Feature Extraction",
+        "backbone_frozen": true,
+        "image_size": "224x224",
+        "batch_size": 32,
+        "epochs": 5,
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_norm": true,
+        "dropout": 0.2,
+        "pooling": "AdaptiveAvgPool"
+      }
+    },
+    "BrainTumorEffNet_Stage2": {
+      "aliases": ["BrainTumorEffNet_Stage2", "BrainTumorEffNet", "EfficientNet", "EffNet", "EX7"],
+      "metric_prefixes": ["BrainTumorEffNet_Stage2", "BrainTumorEffNet", "EfficientNet", "EffNet", "EX7"],
+      "model_files": [
+        "BrainTumorEffNet_Stage1_best.pth",
+        "BrainTumorEffNet_Stage2_best.pth",
+        "BrainTumorEffNet_Stage2.onnx",
+        "BrainTumorEffNet_Stage2.onnx.data"
+      ],
+      "curve_patterns": ["BrainTumorEffNet_Stage2_training_history.png"],
+      "params": {
+        "experiment": "EX7",
+        "architecture": "EfficientNetB0",
+        "training_strategy": "Fine-Tuning",
+        "backbone_early_blocks_frozen": true,
+        "last_feature_blocks_unfrozen": true,
+        "image_size": "224x224",
+        "batch_size": 32,
+        "stage1_epochs": 5,
+        "stage2_epochs": 25,
+        "optimizer": "Adam",
+        "stage1_learning_rate": 0.001,
+        "stage2_learning_rate": 0.0001,
+        "learning_rate": 0.0001,
+        "batch_norm": true,
+        "dropout": 0.2,
+        "pooling": "AdaptiveAvgPool"
+      }
+    }
+  }
+}

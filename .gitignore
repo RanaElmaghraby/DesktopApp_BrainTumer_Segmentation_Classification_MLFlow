@@ -1,0 +1,49 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# MLflow local tracking
+mlruns/
+
+# Build files
+build/
+dist/
+*.spec
+
+# Temporary files
+*.log
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+
+# Local databases
+*.db
+
+# Sensitive reports - review before publishing
+Report/
+
+# Local patient data
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow local files
+mlruns/
