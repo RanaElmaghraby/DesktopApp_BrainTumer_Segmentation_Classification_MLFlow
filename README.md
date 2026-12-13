@@ -171,7 +171,6 @@ BrainTumorAI/
 └── README.md
 ```
 
-*The structure above describes the main project components; local databases, private patient data, and environment files should not be committed to the public repository.*
 
 ---
 
@@ -216,8 +215,6 @@ Open the MLflow interface at:
 ### 5. Launch the Desktop Application
 
 Run the application's main entry-point script.
-
-*Note: Replace the command with the actual entry-point filename once finalized.*
 
 ---
 
