@@ -128,7 +128,7 @@ The application generates PDF reports containing relevant patient information an
 | Image Processing | OpenCV, Pillow |
 | Visualization | Matplotlib |
 | PDF Generation | ReportLab |
-| Desktop Application | Python GUI |
+| Desktop Application | PySide6 |
 
 ---
 
@@ -233,7 +233,27 @@ The classification models were evaluated using:
 Additional visual analysis was performed using Grad-CAM and segmentation overlays.
 
 ---
+---
 
+## 📚 Learning Resources & References
+
+Throughout the development of this project, I used several learning resources and references that helped me understand and implement different parts of the project.
+
+### 1. Brain MRI Classification & Segmentation
+
+- [MRI Classification – Kaggle Notebook](https://www.kaggle.com/code/ahmedfathygwely/mri-classification)
+- [Brain Tumor Detection & Segmentation – Kaggle Notebook](https://www.kaggle.com/code/ahmedfathygwely/brain-tomer-detection-segmentation)
+
+### 2. PyTorch & Deep Learning
+
+- [Hands-On Machine Learning – Book & Notebooks](https://github.com/ageron/handson-mlp) (Starting from Chapter 10).
+- [PyTorch Tutorial – YouTube](https://youtu.be/I9_gp4tErHY?si=0b0O5-ZMYJz9rdwQ)
+
+### 3. U-Net Architecture
+
+- [U-Net Architecture Explained – YouTube](https://youtu.be/rjDDZ79zUIo?si=gp1au543sFayB1VP)
+
+These resources were useful references throughout the learning and development process.
 ## 👩‍💻 Author
 
 **Rana Elmaghraby**
